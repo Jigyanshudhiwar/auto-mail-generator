@@ -1,0 +1,6 @@
+Hello {name},
+
+this is an automatic generated mail made by Jigs
+
+Regards,
+Jigs
